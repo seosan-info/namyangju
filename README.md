@@ -1,6 +1,6 @@
 # namyangju
 
-남양주시 생활정보 — https://seosan-info.github.io/namyangju/
+남양주시 생활정보 — https://today-local.com/namyangju/
 
 - 나들이: 남양주시청 출발 OSRM 도로경로 기준 차로 2시간 안(1시간·1~2시간) 142곳 (2026-12-15)
 - 병의원·약국: 건강보험심사평가원 「전국 병의원 및 약국 현황」(2026.9) 기준 남양주시 1,139곳(약국 292)
